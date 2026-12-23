@@ -1,5 +1,11 @@
 **[Home](Home)**
 
+**[Reignited](Reignited)**
+- [Prayer](Prayer)
+- [Scythe of Vitur](Scythe-of-Vitur)
+
+**[Legacy](Legacy)**
+
 **Basics**
 - [Getting Started](Getting-Started)
 - [Configuration](Configuration)
