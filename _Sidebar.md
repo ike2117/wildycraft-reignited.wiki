@@ -2,7 +2,7 @@
 
 **[Reignited](Reignited)**
 - [Prayer](Prayer)
-- [Scythe of Vitur](Scythe-of-Vitur)
+- [Weapons and equipment](Weapons-and-Equipment)
 
 **[Legacy](Legacy)**
 

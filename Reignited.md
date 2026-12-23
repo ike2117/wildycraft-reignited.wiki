@@ -8,7 +8,7 @@ and adds new features inspired by RuneScape. These pages cover the **`main`** br
 | Page | What it covers |
 | --- | --- |
 | [Prayer](Prayer) | Training Prayer, altars, the Prayer Book and every prayer |
-| [Scythe of Vitur](Scythe-of-Vitur) | How to get it and how its hits work |
+| [Weapons and equipment](Weapons-and-Equipment) | New weapons and gear, including the Scythe of Vitur |
 
 ## Installing
 
